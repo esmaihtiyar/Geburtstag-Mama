@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alles Liebe zum Geburtstag, Mama 💐</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="card">
+    <p class="tag">Für die beste Mama der Welt 💛</p>
+
+    <h1>Alles Liebe zum Geburtstag, Mama 💐</h1>
+
+    <p class="text">
+      Liebe Mama,<br><br>
+      heute ist dein Tag – und wir wollten dir auf eine kleine, besondere Art sagen,
+      wie dankbar wir für dich sind. Danke für deine Liebe, deine Geduld und dafür,
+      dass du immer für uns da bist. ❤️<br><br>
+      Wir wünschen dir einen wunderschönen Geburtstag mit ganz viel Lächeln, Glück
+      und vielen schönen Momenten.
+    </p>
+
+    <div class="gallery" aria-label="Bildergalerie">
+      <img src="bild1.jpg" alt="Erinnerung 1" loading="lazy">
+      <img src="bild2.jpg" alt="Erinnerung 2" loading="lazy">
+      <img src="bild3.jpg" alt="Erinnerung 3" loading="lazy">
+      <img src="bild4.jpg" alt="Erinnerung 4" loading="lazy">
+    </div>
+
+    <div class="box">
+      <h2>Kleine Nachricht 💌</h2>
+      <p class="text">
+        Klick auf den Button:
+      </p>
+      <button id="surprise" type="button">Kleine Überraschung ✨</button>
+      <p id="message" class="message hidden" aria-live="polite"></p>
+    </div>
+
+    <p class="footer">
+      Wir haben dich lieb.<br>
+      <span class="sig">Deine Esma und Nisa </span>
+    </p>
+  </main>
+
+  <script>
+    const btn = document.getElementById("surprise");
+    const msg = document.getElementById("message");
+
+    const messages = [
+      "Du bist mein Zuhause. ❤️",
+      "Danke, dass du immer an mich glaubst.",
+      "Ich bin so dankbar, dich als Mama zu haben 💐",
+      "Heute feiern wir dich! 🎉",
+      "Du bist einfach die Beste. 💛"
+    ];
+
+    btn.addEventListener("click", () => {
+      const random = messages[Math.floor(Math.random() * messages.length)];
+      msg.textContent = random;
+      msg.classList.remove("hidden");
+    });
+  </script>
+</body>
+</html>
